@@ -1,0 +1,22 @@
+Important Fixes
+
+1. Performance and Lag
+
+The game is optimized for Windows Console Host. If you experience lag or low FPS:
+
+- Open Windows Terminal → Settings → Startup.
+- Set "Default terminal application" to "Windows Console Host".
+- Click Save
+- Relaunch the game.
+
+2. Screen Size and Scaling
+
+The game was designed on a 24-inch monitor. Due to course restrictions on advanced programming techniques, automatic display scaling was not implemented.
+
+If the game does not fit your screen properly:
+
+- Ctrl + (+/-): Zoom in/out.
+- Ctrl + Mouse Wheel: Adjust zoom.
+- Alt + Enter: Toggle full-screen mode.
+
+If shortcuts do not work, adjust the font size through console Properties → Font.
